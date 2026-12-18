@@ -41,7 +41,7 @@ and caller-owned payloads.
 
 ```hocon
 dependencies {
-  wav { git = "github.com/sysl-lang/wav", version = "0.1.2" }
+  wav { git = "github.com/sysl-lang/wav", version = "0.1.3" }
 }
 ```
 
